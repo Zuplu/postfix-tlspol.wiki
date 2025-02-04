@@ -19,6 +19,8 @@ Not only do higher TTLs reduce the need for frequent prefetching by specialized 
 
 ## Implementation Guidelines
 
+If you are confident in your DANE setup, please consider gradually increasing the DNS TTL values for both the MX and TLSA records.
+
 ### In Your DNS Zone Files
 
 For example, if you use BIND, update your zone file as follows:
