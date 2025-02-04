@@ -12,7 +12,7 @@ To help build a more secure and reliable email ecosystem, we strongly recommend 
 ## Key Security Advantages
 
 ### Increased Forgery Resistance
-Longer TTLs create a stable, enduring DNS cache. This continuity makes it significantly more difficult for attackers to introduce forged records, as any tampered entry is less likely to propagated.
+Longer TTLs create a stable, enduring DNS cache. This continuity makes it significantly more difficult for attackers to introduce forged records, as any tampered entry is less likely to be propagated quickly enough.
 
 ### Optimized Caching for All
 Not only do higher TTLs reduce the need for frequent prefetching by specialized tools like postfix‑tlspol, but they also benefit all DNS and email servers by reducing overall DNS query load. This leads to faster, more efficient mail delivery across the World Wide Web.
